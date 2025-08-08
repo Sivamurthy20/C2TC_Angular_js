@@ -1,0 +1,14 @@
+<div class="container">
+  <h1>Student List</h1>
+
+  <!-- Input field -->
+  <input type="text" [(ngModel)]="newStudent" placeholder="Enter student name">
+  <button (click)="addStudent()">Add Student</button>
+
+  <!-- Student list -->
+  <ul>
+    <li *ngFor="let student of students; let i = index">
+      {{ student }} <button (click)="removeStudent(i)">Remove</button>
+    </li>
+  </ul>
+</div>

@@ -1,0 +1,23 @@
+<div>
+  <h1>Angular Data Binding Examples</h1>
+
+  <!--Interpolation binding-->
+  <h2>1.Interpolation Binding</h2>
+  <p>Welcome,{{ username }}</p>
+
+
+  <!--Two-way binding-->
+  <h2>2.Two-way Binding</h2>
+  <input type="text" [(ngModel)]="username" placeholder="Type Something....">
+  <p>you typed: {{ userInput }}</p>
+
+  <!--Event binding-->
+  <h2>3.Event Binding</h2>
+  <button (click)="satHello()">Click Here</button>
+
+  <!--Property binding-->
+  <h2>4.Property Binding</h2>
+  <p>
+    <input [value]="username" (input)="onUsernameInput($event)" placeholder="Enter your name">
+  </p>
+</div>
